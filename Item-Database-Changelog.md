@@ -4,6 +4,8 @@
 * **Soul Break Celebration Phase 5 event** - Minotaur Plate (VIII), Hard Edge (VII)
 * **Squall / Irvine event** - Revolver (VIII), Betrayal Sword (VIII), Mystery Veil (VIII), Minotaur Plate (VIII), White Cape (VII)
 
+Note - there is an FFRKI error preventing Irvine's Valiant (VIII) from being added to the database.  Working with cpp to fix the issue
+
 # 6/16/2015
 
 ## Added
