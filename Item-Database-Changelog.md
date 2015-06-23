@@ -1,3 +1,9 @@
+# 6/23/2015
+
+## Added
+* **Soul Break Celebration Phase 5 event** - Minotaur Plate (VIII), Hard Edge (VII)
+* **Squall / Irvine event** - Revolver (VIII), Betrayal Sword (VIII), Mystery Veil (VIII), Minotaur Plate (VIII), White Cape (VII)
+
 # 6/16/2015
 
 ## Added
