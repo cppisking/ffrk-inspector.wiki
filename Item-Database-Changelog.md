@@ -1,10 +1,13 @@
+# 6/29/2015
+
+## Added
+* **Sephiroth / Red XIII event** - Butterfly Edge (VII), One-Winged Angel (VII), Edincoat (VII), Diamond Pin (VII), Shark (VII), Mythril Saber (VII), Shinra Beta (VII)
+
 # 6/23/2015
 
 ## Added
 * **Soul Break Celebration Phase 5 event** - Minotaur Plate (VIII), Hard Edge (VII)
-* **Squall / Irvine event** - Revolver (VIII), Betrayal Sword (VIII), Mystery Veil (VIII), Minotaur Plate (VIII), White Cape (VII), Valiant* (VIII)
-
-*Valiant is listed as a Book weapon at the moment since "Gun" weapons aren't recognized by the code.  Will update when cpp updates the code.
+* **Squall / Irvine event** - Revolver (VIII), Betrayal Sword (VIII), Mystery Veil (VIII), Minotaur Plate (VIII), White Cape (VII), Valiant (VIII)
 
 # 6/16/2015
 
