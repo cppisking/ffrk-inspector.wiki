@@ -1,3 +1,10 @@
+# 7/6/2015
+
+## Added
+* **Balthier / Fran event** - Gladius (XII), Loxley Bow (XII), Ras Algethi (XII), Viking Coat (XII), Golden Armor (XII), Shephard's Bolero (XII), Sash (XII), Rose Corsage (XII), Altair (XII)
+* **Sephiroth / Red XIII event** - Touph Ring (VII)
+
+
 # 6/29/2015
 
 ## Added
