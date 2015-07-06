@@ -3,6 +3,8 @@
 ## Added
 * **Balthier / Fran event** - Gladius (XII), Loxley Bow (XII), Ras Algethi (XII), Viking Coat (XII), Golden Armor (XII), Shephard's Bolero (XII), Sash (XII), Rose Corsage (XII), Altair (XII)
 * **Sephiroth / Red XIII event** - Touph Ring (VII)
+* **Rinoa event relic draw** - Masamune Blade (VII)
+* **Vanille event relic draw** - Power Glove (XIII)
 
 
 # 6/29/2015
