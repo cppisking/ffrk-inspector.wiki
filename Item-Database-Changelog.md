@@ -1,3 +1,9 @@
+# 7/31/2015
+
+## Added
+* **Cecil event** - Mythgraven Blade (IV), Flame Sword (IV), Wind Spear (IV), Dark Armor (IV), Diamond Armor (IV), Gauntlets (IV)
+* **New 2* drops** - Mage Masher (XII), Ashura (IV), Mythril Mace (II), Crossbow (XII)
+
 # 7/6/2015
 
 ## Added
