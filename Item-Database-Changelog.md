@@ -2,6 +2,8 @@
 
 ## Added
 * **Cecil event** - Mythgraven Blade (IV), Flame Sword (IV), Wind Spear (IV), Dark Armor (IV), Diamond Armor (IV), Gauntlets (IV)
+* **Yuna event** - Soft Bracer (X), Magistral Rod (X), Defense Veil (X)
+* **Quistis / Selphie Event** - Flail (VIII), Morning Star (VIII), Sleipnir's Tail (VIII), Hyper Wrist (VIII), Power Vest (VIII), Galbadian Helmet (VIII)
 * **New 2* drops** - Mage Masher (XII), Ashura (IV), Mythril Mace (II), Crossbow (XII)
 
 # 7/6/2015
